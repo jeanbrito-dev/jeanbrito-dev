@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headings/about.svg"><img width="100%" src="./assets/light/headings/about.svg" alt="About"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/about.svg"><img width="100%" src="./assets/light/about.svg" alt="I build modern web applications with an emphasis on the backend, designing REST APIs and developing software that solves real-world problems."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/about.svg"><img width="100%" src="./assets/light/about.svg" alt="Full Stack Developer focused on backend architecture and REST APIs with NestJS, Express, Prisma, and PostgreSQL. I design modular data contracts, JWT authentication, and Dockerized services that integrate cleanly with React, Next.js, and React Native clients."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/glance.svg"><img width="100%" src="./assets/light/glance.svg" alt="Role: Full Stack Developer. Focus: Backend and REST APIs. Base: Caraguatatuba, SP, Brazil."></picture>
 
@@ -21,14 +21,14 @@
 <a href="https://github.com/jeanbrito-dev/ifsp-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/ifsp-api.svg"><img width="49%" src="./assets/light/projects/ifsp-api.svg" alt="ifsp-api: IFSP Eventos REST API with NestJS, Prisma, PostgreSQL, Swagger and Docker"></picture></a>
 <a href="https://github.com/jeanbrito-dev/ifsp-mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/ifsp-mobile.svg"><img width="49%" src="./assets/light/projects/ifsp-mobile.svg" alt="ifsp-mobile: IFSP Eventos mobile client with Expo, React Native, TanStack Query and Zod"></picture></a>
 <a href="https://github.com/jeanbrito-dev/mareln-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/mareln-backend.svg"><img width="49%" src="./assets/light/projects/mareln-backend.svg" alt="mareln-backend: MaréLN events API with modular NestJS, Prisma, JWT auth, Docker and Vitest"></picture></a>
-<a href="https://github.com/jeanbrito-dev/city-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-backend.svg"><img width="49%" src="./assets/light/projects/city-backend.svg" alt="city-backend: Backend API and services for the City project"></picture></a>
-<a href="https://github.com/jeanbrito-dev/city-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-frontend.svg"><img width="49%" src="./assets/light/projects/city-frontend.svg" alt="city-frontend: Web interface for the City project, consuming the backend API"></picture></a>
+<a href="https://github.com/jeanbrito-dev/city-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-backend.svg"><img width="49%" src="./assets/light/projects/city-backend.svg" alt="city-backend: Modular Node.js and Express REST API powering the City web platform"></picture></a>
+<a href="https://github.com/jeanbrito-dev/city-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-frontend.svg"><img width="49%" src="./assets/light/projects/city-frontend.svg" alt="city-frontend: React client for the City platform, integrating with the REST API"></picture></a>
 <a href="https://github.com/jeanbrito-dev/GestureLab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/GestureLab.svg"><img width="49%" src="./assets/light/projects/GestureLab.svg" alt="GestureLab: Interactive computer vision experiments in Python with OpenCV and MediaPipe"></picture></a>
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headings/stack.svg"><img width="100%" src="./assets/light/headings/stack.svg" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg"><img width="100%" src="./assets/light/stack.svg" alt="React, Next.js, React Native, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Node.js, Express, Nest.js, Prisma, REST APIs, PostgreSQL, MySQL, Git, GitHub, Docker, VS Code, Figma, Vercel"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg"><img width="100%" src="./assets/light/stack.svg" alt="React, Next.js, React Native, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Node.js, NestJS, Express, Prisma, REST APIs, JWT Auth, PostgreSQL, MySQL, Git, GitHub, Docker, Swagger, Vercel, Python"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headings/activity.svg"><img width="100%" src="./assets/light/headings/activity.svg" alt="Activity"></picture>
 
