@@ -32,7 +32,7 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jeanbrito-dev&locale=en&mode=daily&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=22D3EE&sideLabels=9CA3AF&dates=6B7280"><img height="150" src="https://streak-stats.demolab.com?user=jeanbrito-dev&locale=en&mode=daily&theme=transparent&hide_border=true&ring=0891B2&fire=0891B2&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0891B2&sideLabels=475569&dates=64748B" alt="GitHub streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jeanbrito-dev&locale=en&mode=daily&theme=transparent&hide_border=true&ring=D4AF37&fire=E8C872&currStreakNum=F4F4F6&sideNums=F4F4F6&currStreakLabel=D4AF37&sideLabels=A1A1AA&dates=71717A"><img height="150" src="https://streak-stats.demolab.com?user=jeanbrito-dev&locale=en&mode=daily&theme=transparent&hide_border=true&ring=B4831E&fire=D4AF37&currStreakNum=18181B&sideNums=18181B&currStreakLabel=B4831E&sideLabels=52525B&dates=71717A" alt="GitHub streak"></picture>
 <img height="150" src="https://raw.githubusercontent.com/jeanbrito-dev/jeanbrito-dev/languages-output/languages.svg" alt="Top languages">
 
 </div>
