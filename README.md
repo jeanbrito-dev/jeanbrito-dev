@@ -18,10 +18,12 @@
 
 <div align="center">
 
-<a href="https://github.com/jeanbrito-dev/mareln-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/mareln-backend.svg"><img width="49%" src="./assets/light/projects/mareln-backend.svg" alt="mareln-backend"></picture></a>
-<a href="https://github.com/jeanbrito-dev/mascot_assistent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/mascot_assistent.svg"><img width="49%" src="./assets/light/projects/mascot_assistent.svg" alt="mascot_assistent"></picture></a>
-<a href="https://github.com/jeanbrito-dev/city-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-backend.svg"><img width="49%" src="./assets/light/projects/city-backend.svg" alt="city-backend"></picture></a>
-<a href="https://github.com/jeanbrito-dev/city-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-frontend.svg"><img width="49%" src="./assets/light/projects/city-frontend.svg" alt="city-frontend"></picture></a>
+<a href="https://github.com/jeanbrito-dev/ifsp-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/ifsp-api.svg"><img width="49%" src="./assets/light/projects/ifsp-api.svg" alt="ifsp-api: IFSP Eventos REST API with NestJS, Prisma, PostgreSQL, Swagger and Docker"></picture></a>
+<a href="https://github.com/jeanbrito-dev/ifsp-mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/ifsp-mobile.svg"><img width="49%" src="./assets/light/projects/ifsp-mobile.svg" alt="ifsp-mobile: IFSP Eventos mobile client with Expo, React Native, TanStack Query and Zod"></picture></a>
+<a href="https://github.com/jeanbrito-dev/mareln-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/mareln-backend.svg"><img width="49%" src="./assets/light/projects/mareln-backend.svg" alt="mareln-backend: MaréLN events API with modular NestJS, Prisma, JWT auth, Docker and Vitest"></picture></a>
+<a href="https://github.com/jeanbrito-dev/city-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-backend.svg"><img width="49%" src="./assets/light/projects/city-backend.svg" alt="city-backend: Backend API and services for the City project"></picture></a>
+<a href="https://github.com/jeanbrito-dev/city-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/city-frontend.svg"><img width="49%" src="./assets/light/projects/city-frontend.svg" alt="city-frontend: Web interface for the City project, consuming the backend API"></picture></a>
+<a href="https://github.com/jeanbrito-dev/GestureLab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/GestureLab.svg"><img width="49%" src="./assets/light/projects/GestureLab.svg" alt="GestureLab: Interactive computer vision experiments in Python with OpenCV and MediaPipe"></picture></a>
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headings/stack.svg"><img width="100%" src="./assets/light/headings/stack.svg" alt="Tech stack"></picture>
